@@ -3,7 +3,7 @@
 
 package:
   name: r-vinecopula
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2209905ebe87aec0a2b631b03cb0ec6db0b1a11b7ad42e77deec0d78d7c67cc3
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
